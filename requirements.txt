@@ -1,0 +1,16 @@
+#####################################################
+#                                                                                                                          #
+#   install from  folder using  >pip install -r requirements.txt          #
+#                                                                                                                          #
+#####################################################
+
+#python version 3.10.2 or newer
+
+numpy
+scipy
+pillow
+scikit-image
+networkx
+
+
+
